@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reddit Client - Multi Lane Viewer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1>📱 Reddit Multi-Lane Client</h1>
+            <p class="subtitle">View multiple subreddits side by side</p>
+        </header>
+
+        <!-- Add Subreddit Section -->
+        <div class="add-subreddit-section">
+            <div class="input-group">
+                <input 
+                    type="text" 
+                    id="subredditInput" 
+                    placeholder="Enter subreddit name (e.g., javascript)"
+                    autocomplete="off"
+                >
+                <button id="addSubredditBtn" class="btn-primary">
+                    + Add Subreddit
+                </button>
+            </div>
+            <p class="hint">Press Enter or click the button to add a subreddit</p>
+        </div>
+
+        <!-- Lanes Container - This will hold all subreddit lanes -->
+        <div id="lanesContainer" class="lanes-container">
+            <!-- Subreddit lanes will be dynamically added here -->
+            <div class="empty-state">
+                <div class="empty-icon">📭</div>
+                <h3>No subreddits added yet</h3>
+                <p>Add your first subreddit to get started!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
